@@ -3,13 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Landing Page</title>
+  <meta name="description" content="Lavtlea - Modern business solutions to help you grow, built with HTML & CSS.">
+  <title>Lavtlea - Empower Your Business</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
-    <div class="logo">MyBrand</div>
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#667eea"/>
+        <path d="M2 17L12 22L22 17" stroke="#667eea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M2 12L12 17L22 12" stroke="#764ba2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Lavtlea
+    </div>
     <nav>
       <ul>
         <li><a href="#home">Home</a></li>
@@ -21,28 +29,61 @@
   </header>
 
   <section class="hero" id="home">
-    <h1>Welcome to My Landing Page</h1>
-    <p>This is a short tagline describing what we do.</p>
-    <button>Get Started</button>
+    <div class="hero-text">
+      <h1>Empower Your Business with Modern Solutions</h1>
+      <p>Drive growth, enhance productivity, and achieve more with tools built for modern teams.</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Get Started</button>
+        <a href="#services" class="btn-link">Explore Services →</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="/assets/prof.jpg" alt="Lavtlea team member working">
+      <div class="badge">🟢 Active 2k+ Members</div>
+    </div>
+  </section>
+
+  <section class="brands">
+    <p>Trusted by teams at</p>
+    <div class="brand-logos">
+      <span>Ovalism</span>
+      <span>Orbital</span>
+      <span>Webflow</span>
+      <span>Nextora</span>
+    </div>
   </section>
 
   <section class="features" id="about">
     <div class="feature-box">
-      <h3>Feature One</h3>
-      <p>Some description text here.</p>
+      <div class="feature-icon">⚡</div>
+      <h3>Fast Performance</h3>
+      <p>Built for speed, so your team gets more done with less waiting around.</p>
     </div>
     <div class="feature-box">
-      <h3>Feature Two</h3>
-      <p>Some description text here.</p>
+      <div class="feature-icon">🔒</div>
+      <h3>Secure by Design</h3>
+      <p>Your data stays protected with industry-standard security practices.</p>
     </div>
     <div class="feature-box">
-      <h3>Feature Three</h3>
-      <p>Some description text here.</p>
+      <div class="feature-icon">🤝</div>
+      <h3>24/7 Support</h3>
+      <p>Our team is here around the clock to help you whenever you need it.</p>
     </div>
   </section>
 
+  <section class="cta" id="services">
+    <h2>Ready to get started?</h2>
+    <p>Join thousands of businesses already growing with Lavtlea.</p>
+    <button class="btn-primary">Sign Up Now</button>
+  </section>
+
   <footer id="contact">
-    <p>&copy; 2026 MyBrand. All rights reserved.</p>
+    <p>&copy; 2026 Lavtlea. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
   </footer>
 
 </body>
